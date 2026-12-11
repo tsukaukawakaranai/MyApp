@@ -19,12 +19,18 @@
     <button onclick="increase()">数字を増やす</button>
 
     <script>
-        let count = 0;
+    
+let count = Number(localStorage.getItem("count")) || 0;
 
-        function increase() {
-            count = count + 1;
-            document.getElementById("count").textContent = count;
-        }
+document.getElementById("count").textContent = count;
+
+function increase() {
+    count = count + 1;
+    document.getElementById("count").textContent = count;
+    localStorage.setItem("count", count);
+}
+
+        
     </script>
 </body>
 </html>
