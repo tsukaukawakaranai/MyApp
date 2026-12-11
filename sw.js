@@ -4,7 +4,7 @@ const FILES = [
     "./",
     "./index.html",
     "./style.css",
-    "./icon.png"
+    "./icon.jpg"
 ];
 
 self.addEventListener("install", event => {
